@@ -9,7 +9,7 @@
 6. Open ```View > Tool Windows > Device File Explorer``` and place your maps in your mobile phone device storage. There should be a ```OHDM``` (In the android emulator, you may have to create it: `Device Explorerer > sdcard > New`) directory in the internal storage. 
 
 ## Follow these instructions to run the download server
-1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```
-2. ```git clone https://github.com/OpenHistoricalDataMap/DowloadWebService```
-3.Follow the instructions ```DowloadWebService/Readme.md```
-4.Change the Variables in ```OfflineViewer/ServerCommunication/Variables``` to your needs
+1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```.
+2. ```git clone https://github.com/OpenHistoricalDataMap/DowloadWebService```.
+3.Follow the instructions ```DowloadWebService/Readme.md```.
+4.Change the Variables in ```OfflineViewer/ServerCommunication/Variables``` to your needs.
