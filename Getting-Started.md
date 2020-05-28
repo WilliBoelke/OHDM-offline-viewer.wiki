@@ -11,3 +11,5 @@
 ##Follow these instructions to run the download server
 1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```
 2. ```git clone https://github.com/OpenHistoricalDataMap/DowloadWebService```
+3.Follow the instructions ```DowloadWebService/Readme.md```
+4.Change the Variables in ```OfflineViewer/ServerCommunication/Variables``` to your needs
