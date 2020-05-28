@@ -1,8 +1,7 @@
 Follow these instructions to build and run the OHDM Offline Viewer*
 1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```
 2. [Install Android Studio](https://developer.android.com/sdk/index.html).
-3. [Downlaod Open Historical Data maps](http://www.ohdm.net/)
-4. Import the project. Open Android Studio, click `Open an existing Android
+3. Import the project. Open Android Studio, click `Open an existing Android
    Studio project` and select the project. Gradle will build the project.
 4. Connect your Android Device with your Computer.
 5. Run the app. Click `Run > Run 'app'`. After the project builds you'll be
