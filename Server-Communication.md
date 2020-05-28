@@ -15,6 +15,5 @@ Lists files hosted on FTP Remote Server
 Downloads files from FTP Remote Server
 
 ## Variables
-Downloads files from FTP Remote Server
 Contains all needed information about the Server such as IP address, ports and (ftp) user ingerdients.
 You need to chane the in case you host your own Server on a different location.
