@@ -4,8 +4,8 @@ To avoid caching dozens of different zoom layers, vector tiles are being used. T
 
 ## Index 
 
-Getting Started: <br/>
+### Getting Started: <br/>
 [Getting Stared](https://github.com/WilliBoelke/OHDMOfflineViewer/wiki/Getting-Started)
 
-Documentation: <br/>
+### Documentation: <br/>
 [Server Connection](https://github.com/WilliBoelke/OHDMOfflineViewer/wiki/Server-Connection)
