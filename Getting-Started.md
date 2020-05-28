@@ -10,4 +10,4 @@
 
 ##Follow these instructions to run the download server
 1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```
-2. ```https://github.com/OpenHistoricalDataMap/DowloadWebService```
+2. ```git clone https://github.com/OpenHistoricalDataMap/DowloadWebService```
